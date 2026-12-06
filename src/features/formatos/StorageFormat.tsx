@@ -1,6 +1,6 @@
-import type { StorageFormatData } from "@/pages/admin/formatos/types";
-import { fmtFecha } from "@/pages/admin/formatos/types";
-import { ArrowNE, PlusMark } from "@/pages/admin/formatos/icons";
+import type { StorageFormatData } from "@/features/formatos/types";
+import { fmtFecha } from "@/features/formatos/types";
+import { ArrowNE, PlusMark } from "@/features/formatos/icons";
 
 const display = { fontFamily: "var(--font-display, 'Courier New', monospace)" };
 const line = "0.2mm solid #8a8a8a";

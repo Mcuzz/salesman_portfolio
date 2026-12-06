@@ -1,11 +1,11 @@
 "use client";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
-import { StorageFormat } from "@/pages/admin/formatos/StorageFormat";
-import { FormatSheet } from "@/pages/admin/formatos/FormatSheet";
-import { emptyStorage, type StorageFormatData } from "@/pages/admin/formatos/types";
-import { formatosRepo } from "@/pages/admin/formatos/repo";
-import { resizedDataUrl } from "@/pages/admin/formatos/image";
+import { StorageFormat } from "@/features/formatos/StorageFormat";
+import { FormatSheet } from "@/features/formatos/FormatSheet";
+import { emptyStorage, type StorageFormatData } from "@/features/formatos/types";
+import { formatosRepo } from "@/features/formatos/repo";
+import { resizedDataUrl } from "@/features/formatos/image";
 
 const PX_W = 816, PX_H = 528; // 215.9 x 139.7 mm a 96 dpi
 

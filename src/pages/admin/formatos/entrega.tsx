@@ -1,12 +1,12 @@
 import { useState } from "react";
 import { createPortal } from "react-dom";
-import { DeliveryFormat } from "@/pages/admin/formatos/DeliveryFormat";
-import { FormatSheet } from "@/pages/admin/formatos/FormatSheet";
-import { emptyDelivery, type DeliveryFormatData } from "@/pages/admin/formatos/types";
-import { deliveryRepo } from "@/pages/admin/formatos/repo";
-import { resizedDataUrl } from "@/pages/admin/formatos/image";
-import { useFormatPair } from "@/pages/admin/formatos/useFormatPair";
-import { ActionBar, Field, PairPreview, PairTabs, inputCls } from "@/pages/admin/formatos/ui";
+import { DeliveryFormat } from "@/features/formatos/DeliveryFormat";
+import { FormatSheet } from "@/features/formatos/FormatSheet";
+import { emptyDelivery, type DeliveryFormatData } from "@/features/formatos/types";
+import { deliveryRepo } from "@/features/formatos/repo";
+import { resizedDataUrl } from "@/features/formatos/image";
+import { useFormatPair } from "@/features/formatos/useFormatPair";
+import { ActionBar, Field, PairPreview, PairTabs, inputCls } from "@/features/formatos/ui";
 
 export default function EntregaPage() {
   const { a, b, d, setD, active, setActive, dup, second, toggleDup, toggleSecond, mounted } =
