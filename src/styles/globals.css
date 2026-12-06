@@ -25,3 +25,34 @@
     transform: translateY(0);
   }
 }
+
+@page { size: letter; margin: 0; }
+
+.print-root { display: none; }
+
+@media print {
+  body > *:not(.print-root) { display: none !important; }
+  .print-root { display: block; }
+  html, body { background: #fff !important; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+@page { size: letter; margin: 0; }
+
+.print-root { display: none; }
+
+@media print {
+  body > *:not(.print-root) { display: none !important; }
+  .print-root { display: block; }
+  html, body { background: #fff !important; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+@font-face {
+  font-family: "ArchitypeVan";
+  src: url("/fonts/architypeVan.ttf") format("truetype");
+  font-display: swap;
+}
+
+:root {
+  --font-display: "ArchitypeVan", "Courier New", monospace;
+}

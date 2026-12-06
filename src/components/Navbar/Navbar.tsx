@@ -2,6 +2,7 @@ import { useState } from "react";
 import NavbarLinks from "./NavbarLinks";
 import NavbarSearch from "./NavbarSearch";
 import Logo from "@/icons/logo.svg";
+import NavbarFormatosMenu from "./NavbarFormatosMenu";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -10,14 +11,17 @@ export default function Navbar() {
     <header className="fixed inset-x-0 top-0 z-[60] w-full bg-white">
       <div className="mx-auto w-[calc(100%-32px)] max-w-[1130px] py-5 sm:w-[calc(100%-48px)]">
         <nav className="flex min-h-7 items-center justify-between ">
-          {/* Logo */}
-          <a
-            href="/"
-            aria-label="Ir a proyectos"
-            className="flex shrink-0 items-center"
-          >
-            <Logo className="h-7 w-auto max-w-[110px]" />
-          </a>
+          {/* Logo + pestaña de herramientas */}
+          <div className="flex shrink-0 items-center gap-2">
+            <a
+              href="/"
+              aria-label="Ir a proyectos"
+              className="flex shrink-0 items-center"
+            >
+              <Logo className="h-7 w-auto max-w-[110px]" />
+            </a>
+            <NavbarFormatosMenu />
+          </div>
 
           {/* Navegación de escritorio */}
           <div className="hidden min-w-0 flex-1 md:flex">
